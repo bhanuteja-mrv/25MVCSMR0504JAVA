@@ -1,0 +1,36 @@
+package week3;
+
+public class constructoroverloaded {
+    static class Student5 {
+    int id;
+    String name;
+    int age;
+
+    // Two argument constructor
+    Student5(int i, String n) {
+        id = i;
+        name = n;
+    }
+
+    // Three argument constructor
+    Student5(int i, String n, int a) {
+        id = i;
+        name = n;
+        age = a;
+    }
+
+    void display() {
+        System.out.println(id + " " + name + " " + age);
+    }
+}
+
+    public static void main(String[] args) {
+
+        Student5 s1 = new Student5(10, "bhanu");
+        Student5 s2 = new Student5(20, "teja", 100);
+
+        s1.display();
+        s2.display();
+    }
+}
+
